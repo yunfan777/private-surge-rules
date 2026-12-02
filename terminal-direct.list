@@ -1,0 +1,6 @@
+# iTerm / SSH / Instabox
+PROCESS-NAME,/Applications/iTerm.app/
+PROCESS-NAME,/usr/bin/ssh
+PROCESS-NAME,ssh
+DOMAIN,api.instabox.sh
+PROCESS-NAME,instabox

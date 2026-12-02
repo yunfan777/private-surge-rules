@@ -1,0 +1,20 @@
+
+# yunfeifan
+
+
+
+# SUFFIX
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,grok.com
+
+
+
+# KEYWORD
+DOMAIN-KEYWORD,openai
+DOMAIN-KEYWORD,chatgpt
+DOMAIN-KEYWORD,gemini
+DOMAIN-KEYWORD,claude
+DOMAIN-KEYWORD,grok
