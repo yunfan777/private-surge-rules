@@ -15,7 +15,7 @@ NEW_HOST="${BASH_REMATCH[1]}"
 NEW_HOST="${NEW_HOST%%:*}"
 
 PROFILE="/Users/yunfeifan/Library/Application Support/Surge/Profiles/MySurge.conf"
-CUSTOM_RULES="/Users/yunfeifan/yunfeifan/surge-rule/custom-rules.dconf"
+CUSTOM_RULES="/Users/yunfeifan/Library/Application Support/Surge/Profiles/custom-rules.dconf"
 SURGE_CLI="/Applications/Surge.app/Contents/Applications/surge-cli"
 
 if [[ ! -f "$PROFILE" ]]; then
