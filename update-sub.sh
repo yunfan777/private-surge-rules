@@ -66,3 +66,12 @@ fi
 if [[ -x "$SURGE_CLI" ]]; then
   "$SURGE_CLI" reload && echo "已触发 Surge 重新加载配置（如有新订阅，请顺手点一下「更新外部资源」）" || true
 fi
+
+# 如果 iCloud Drive 中已部署 iOS 配置，同步刷新 MySurge-iOS.conf
+REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
+ICLOUD_IOS_CONF="$HOME/Library/Mobile Documents/iCloud~com~nssurge~inc/Documents/MySurge-iOS.conf"
+if [[ -f "$ICLOUD_IOS_CONF" && -x "$REPO_DIR/deploy-ios.sh" ]]; then
+  echo ""
+  echo "检测到 iCloud Drive 中的 Surge iOS 配置，正在同步更新..."
+  "$REPO_DIR/deploy-ios.sh" "$NEW_URL"
+fi
