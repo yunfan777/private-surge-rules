@@ -15,7 +15,7 @@ IN-PORT,16154,"🎯 AdsPower"
 # --- GitHub 全流量（置于 iTerm / ssh 直连规则之前，确保浏览器、gh CLI、git HTTPS/SSH 统一出口）---
 PROCESS-NAME,gh,"🎯 GitHub"
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/github-hk03.list,"🎯 GitHub"
-RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.list,"🎯 GitHub",no-resolve
+RULE-SET,https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GitHub/GitHub.list,"🎯 GitHub",no-resolve
 
 # --- 终端与开发工具直连 ---
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/terminal-direct.list,DIRECT
@@ -24,7 +24,7 @@ RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/terminal-direct.list,DIRECT
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/sg-proxy.list,"🎯 新加坡家宽",no-resolve
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/hk-proxy.list,"🎯 香港家宽",no-resolve
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/tw-proxy.list,"🎯 台湾家宽",no-resolve
-RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list,"🎯 Twitter",no-resolve
+RULE-SET,https://testingcf.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/Twitter/Twitter.list,"🎯 Twitter",no-resolve
 RULE-SET,"/Users/yunfeifan/Library/Mobile Documents/iCloud~com~nssurge~inc/Documents/x.list","🎯 Twitter",no-resolve
 RULE-SET,"/Users/yunfeifan/Library/Mobile Documents/iCloud~com~nssurge~inc/Documents/tw.list","🎯 台湾家宽",no-resolve
 RULE-SET,/Users/yunfeifan/yunfeifan/surge-rule/us-proxy.list,"🎯 美国家宽",no-resolve
