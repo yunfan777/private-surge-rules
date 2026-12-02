@@ -1,0 +1,9 @@
+#!name=NTP Direct
+#!desc=放行 NTP 校时直连并跳过 Fake-IP
+#!category=NTP工具
+
+[General]
+always-real-ip = %APPEND% time.apple.com, time.*.apple.com, time.*.com, ntp.*.com, *.pool.ntp.org
+
+[Rule]
+DEST-PORT,123,DIRECT

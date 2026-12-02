@@ -1,0 +1,10 @@
+#!name=My General Hardening
+#!desc=防 DNS/IPv6 泄漏 + AdsPower 16154 端口持久化（切换任意配置均自动生效）
+#!category=个人定制
+
+[General]
+socks5-listen = 0.0.0.0:6153, 127.0.0.1:16154
+ipv6 = false
+ipv6-vif = disabled
+dns-server = 223.5.5.5, 119.29.29.29
+encrypted-dns-server = https://223.5.5.5/dns-query, https://1.12.12.12/dns-query

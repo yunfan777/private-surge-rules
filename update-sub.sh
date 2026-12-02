@@ -14,12 +14,13 @@ fi
 NEW_HOST="${BASH_REMATCH[1]}"
 NEW_HOST="${NEW_HOST%%:*}"
 
-PROFILE="/Users/yunfeifan/Library/Application Support/Surge/Profiles/MySurge.conf"
-CUSTOM_RULES="/Users/yunfeifan/Library/Application Support/Surge/Profiles/custom-rules.dconf"
+SURGE_PROFILES="$HOME/Library/Application Support/Surge/Profiles"
+PROFILE="$SURGE_PROFILES/MySurge.conf"
+CUSTOM_RULES="$SURGE_PROFILES/custom-rules.dconf"
 SURGE_CLI="/Applications/Surge.app/Contents/Applications/surge-cli"
 
 if [[ ! -f "$PROFILE" ]]; then
-  echo "错误: 未找到主配置文件 $PROFILE"
+  echo "错误: 未找到主配置文件 $PROFILE（请先运行 ./install.sh '<订阅 URL>'）"
   exit 1
 fi
 
